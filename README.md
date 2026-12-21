@@ -1,41 +1,37 @@
-# IslamCal — Alat Hitung Lengkap untuk Muslim Indonesia
+# IslamCal: Alat Hitung untuk Muslim Indonesia
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![React](https://img.shields.io/badge/React-18-61dafb?logo=react)](https://react.dev)
 
-Koleksi kalkulator Islam dalam satu aplikasi: zakat, waris, jadwal sholat, konversi kalender Hijriah, dan lainnya. Gratis, offline-ready, tanpa iklan.
+Kumpulan kalkulator ibadah dan keuangan Islam dalam satu aplikasi web, untuk Muslim yang ingin menghitung zakat, waris, biaya haji, qurban, dan aqiqah tanpa daftar akun.
 
----
+Demo online: saat ini belum ada alamat publik yang aktif untuk repo ini. Jalankan sendiri dengan langkah di bawah.
 
-## Fitur
+> Semua hasil adalah estimasi. Untuk kepastian hukum syar'i, tanyakan ke ustadz atau lembaga berwenang.
 
-- 🕌 **Multi-kalkulator** — Zakat, waris, jadwal sholat, konversi Hijriah
-- 📅 **Kalender Hijriah** — Konversi tanggal Masehi ↔ Hijriah
-- 🌙 **Jadwal Sholat** — Berdasarkan koordinat GPS
-- 📱 **PWA** — Installable, bisa dipakai offline
-- 🌐 **No Backend** — Semua kalkulasi di browser
+## Yang bisa dilakukan
 
----
+- Zakat: kalkulator zakat mal, penghasilan/profesi, emas, perak, perdagangan, pertanian, dan zakat fitrah, dengan riwayat hitungan.
+- Waris (faraid): pembagian warisan Islam.
+- Biaya haji: estimasi biaya dengan inflasi; tabungan haji: simulasi setoran bulanan.
+- Qurban: biaya kambing dan sapi patungan; aqiqah: biaya kambing untuk bayi.
+- Tasbih digital: penghitung dzikir dengan pengingat harian.
+- Konverter tanggal Masehi ke Hijriyah dan hari besar.
+- Kalkulasi jalan di browser. Data yang tersimpan (riwayat zakat, hitungan dzikir, pengaturan tema) ada di localStorage perangkatmu.
 
-## Quick Start
+## Jalankan di komputer sendiri
 
 ```bash
 git clone https://github.com/alfindigital/islamcal.git
 cd islamcal
 npm install
 npm run dev
-npm run build
 ```
 
----
+Perintah lain: `npm test`, `npm run lint`, `npm run build`.
 
-## Stack
+## Teknologi
 
-- React 18 + Vite + TypeScript
-- Tailwind CSS + shadcn/ui
-- PWA ready
-
----
+React 18, Vite, TypeScript, Tailwind CSS, shadcn/ui.
 
 ## Lisensi
 
