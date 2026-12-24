@@ -63,7 +63,7 @@ export const Faraid: React.FC = () => {
 
     const shares: Array<{ name: string; fraction: string; percentage: number; amount: number; blocked?: boolean; blockedBy?: string }> = [];
     let totalFurudh = 0;
-    let ashabahHeirs: Array<{ name: string; parts: number; count: number }> = [];
+    const ashabahHeirs: Array<{ name: string; parts: number; count: number }> = [];
 
     // Spouse
     if (gender === 'L' && istri) {

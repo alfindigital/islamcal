@@ -16,7 +16,7 @@ function loadReminder(): ReminderData {
   try {
     const raw = localStorage.getItem(REMINDER_KEY);
     if (raw) return JSON.parse(raw);
-  } catch {}
+  } catch { /* Gunakan nilai awal jika data lokal tidak terbaca. */ }
   return { enabled: false, time: '05:00', lastNotified: '' };
 }
 

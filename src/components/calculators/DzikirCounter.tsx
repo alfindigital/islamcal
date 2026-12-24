@@ -39,7 +39,7 @@ function loadData(): DzikirData {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) return JSON.parse(raw);
-  } catch {}
+  } catch { /* Gunakan nilai awal jika data lokal tidak terbaca. */ }
   return { currentPresetId: '', currentCount: 0, lifetimeTotal: 0, sessionTotal: 0, lastDate: '', streak: 0, completedToday: [] };
 }
 
@@ -84,14 +84,14 @@ export const DzikirCounter: React.FC = () => {
   const handleTap = useCallback(() => {
     if (completed) return;
     // Haptic
-    try { navigator.vibrate?.(15); } catch {}
+    try { navigator.vibrate?.(15); } catch { /* Getaran opsional pada perangkat yang mendukung. */ }
 
     const newCount = count + 1;
     const newLifetime = data.lifetimeTotal + 1;
     const newSession = data.sessionTotal + 1;
     const isComplete = newCount >= target;
 
-    let newData = { ...data, currentCount: newCount, lifetimeTotal: newLifetime, sessionTotal: newSession, lastDate: today };
+    const newData = { ...data, currentCount: newCount, lifetimeTotal: newLifetime, sessionTotal: newSession, lastDate: today };
 
     if (isComplete) {
       // Check if full set completed
