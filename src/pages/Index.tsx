@@ -41,7 +41,7 @@ interface NavItem {
   description: string;
 }
 
-const SITE = 'https://islamcal.lovable.app';
+const SITE = 'https://islamcal.pages.dev';
 
 const NAV_ITEMS: NavItem[] = [
   { id: 'zakat', label: 'Zakat', icon: Coins, category: '💰 Keuangan Islam', path: '/zakat',

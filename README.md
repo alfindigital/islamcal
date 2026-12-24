@@ -4,7 +4,7 @@
 
 Kumpulan kalkulator ibadah dan keuangan Islam dalam satu aplikasi web, untuk Muslim yang ingin menghitung zakat, waris, biaya haji, qurban, dan aqiqah tanpa daftar akun.
 
-Demo online: saat ini belum ada alamat publik yang aktif untuk repo ini. Jalankan sendiri dengan langkah di bawah.
+[Buka IslamCal](https://islamcal.pages.dev/) | [Biaya haji](https://islamcal.pages.dev/biaya-haji) | [Tabungan haji](https://islamcal.pages.dev/tabungan-haji)
 
 > Semua hasil adalah estimasi. Untuk kepastian hukum syar'i, tanyakan ke ustadz atau lembaga berwenang.
 

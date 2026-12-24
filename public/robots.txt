@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://islamcal.lovable.app/sitemap.xml
+Sitemap: https://islamcal.pages.dev/sitemap.xml
