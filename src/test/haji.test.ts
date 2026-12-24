@@ -24,3 +24,25 @@ test('saldo awal ikut tumbuh dan grafik berhenti tepat pada target waktu', () =>
   expect(plan.series).toEqual([{month:1,balance:202}]);
   expect(savings(1000000,0,25,0)?.series.map(x=>x.month)).toEqual([12,24,25]);
 });
+test('setoran minimum cukup dan satu rupiah di bawahnya tidak cukup', () => {
+  for (const months of [1, 2, 12, 25, 120, 600]) {
+    for (const rate of [0, 3, 5.25]) {
+      const target = 48000000;
+      const plan = savings(target, 1000000, months, rate)!;
+      function project(payment: number) {
+        let balance = 1000000;
+        for (let i = 0; i < months; i++) {
+          balance += Math.round(balance * rate / 1200) + payment;
+        }
+        return balance;
+      }
+      expect(project(plan.monthly)).toBeGreaterThanOrEqual(target);
+      if (plan.monthly) expect(project(plan.monthly - 1)).toBeLessThan(target);
+    }
+  }
+});
+
+test('tolak jangka dan persentase di luar batas', () => {
+  for (const months of [-1, 0, 1.5, 601]) expect(savings(100, 0, months, 0)).toBeNull();
+  for (const rate of [-1, Infinity, NaN, 101]) expect(savings(100, 0, 12, rate)).toBeNull();
+});
