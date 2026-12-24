@@ -51,11 +51,11 @@ const NAV_ITEMS: NavItem[] = [
     title: 'Kalkulator Waris (Faraid) — Pembagian Warisan Islam | IslamCal',
     description: 'Hitung pembagian harta waris menurut hukum faraid Islam. Mendukung ahli waris istri, suami, anak, orang tua, saudara sesuai mazhab Syafi\'i.' },
   { id: 'haji', label: 'Biaya Haji', icon: Landmark, category: '🕋 Ibadah & Ritual', path: '/biaya-haji',
-    title: 'Kalkulator Biaya Haji — Estimasi BPIH dengan Inflasi | IslamCal',
-    description: 'Estimasi biaya haji masa depan dengan perhitungan inflasi tahunan. Pilih reguler atau plus, tentukan tahun berangkat, dan rencanakan dana.' },
+    title: 'Kalkulator Biaya Haji — Biaya per Jemaah dan Sisa Pembayaran | IslamCal',
+    description: 'Hitung biaya rombongan dari harga yang Anda isi, perlengkapan, uang saku dan pembayaran sebelumnya.' },
   { id: 'tabungan', label: 'Tabungan Haji', icon: Calculator, category: '🕋 Ibadah & Ritual', path: '/tabungan-haji',
     title: 'Kalkulator Tabungan Haji — Simulasi Setoran Bulanan | IslamCal',
-    description: 'Hitung setoran bulanan tabungan haji dengan rumus PMT. Tentukan target, jangka waktu, dan imbal hasil untuk capai biaya haji.' },
+    description: 'Hitung setoran bulanan tabungan haji dari sisa biaya. Tentukan target, jangka waktu, dan imbal hasil untuk capai biaya haji.' },
   { id: 'qurban', label: 'Qurban', icon: Heart, category: '🕋 Ibadah & Ritual', path: '/qurban',
     title: 'Kalkulator Qurban — Biaya Kambing & Sapi Patungan | IslamCal',
     description: 'Hitung biaya qurban kambing atau sapi termasuk patungan 7 orang. Lengkap dengan syarat sah hewan dan waktu penyembelihan.' },
@@ -89,6 +89,7 @@ const Index: React.FC = () => {
   const activeCalc: CalcId = pathToCalc(location.pathname);
 
   const [menuOpen, setMenuOpen] = useState(false);
+  const [hajiValues, setHajiValues] = useState(['', '', '', '1', '']);
   const [tabunganTarget, setTabunganTarget] = useState(0);
   const settings = useSettings();
 
@@ -97,7 +98,7 @@ const Index: React.FC = () => {
     if (!item) return;
     // startTransition keeps the previous calc interactive while the new
     // chunk loads, so the tab switch never blocks the main thread.
-    startTransition(() => navigate(item.path));
+    startTransition(() => { void navigate(item.path); });
   }, [navigate]);
 
   const navigateToTabungan = useCallback((target: number) => {
@@ -116,7 +117,7 @@ const Index: React.FC = () => {
     switch (activeCalc) {
       case 'zakat': return <ZakatMal />;
       case 'faraid': return <Faraid />;
-      case 'haji': return <BiayaHaji onNavigateTabungan={navigateToTabungan} />;
+      case 'haji': return <BiayaHaji values={hajiValues} setValues={setHajiValues} onNavigateTabungan={navigateToTabungan} />;
       case 'tabungan': return <TabunganHaji initialTarget={tabunganTarget} />;
       case 'qurban': return <Qurban />;
       case 'aqiqah': return <Aqiqah />;

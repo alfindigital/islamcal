@@ -12,7 +12,7 @@ Demo online: saat ini belum ada alamat publik yang aktif untuk repo ini. Jalanka
 
 - Zakat: kalkulator zakat mal, penghasilan/profesi, emas, perak, perdagangan, pertanian, dan zakat fitrah, dengan riwayat hitungan.
 - Waris (faraid): pembagian warisan Islam.
-- Biaya haji: estimasi biaya dengan inflasi; tabungan haji: simulasi setoran bulanan.
+- Biaya haji: isi biaya per jemaah, jumlah jemaah dan total pembayaran. Sisa biaya menjadi target tabungan bulanan. Tarif dan imbal hasil tidak ditentukan aplikasi. Isian hilang saat halaman dimuat ulang.
 - Qurban: biaya kambing dan sapi patungan; aqiqah: biaya kambing untuk bayi.
 - Tasbih digital: penghitung dzikir dengan pengingat harian.
 - Konverter tanggal Masehi ke Hijriyah dan hari besar.
