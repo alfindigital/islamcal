@@ -8,6 +8,10 @@ Kumpulan kalkulator ibadah dan keuangan Islam dalam satu aplikasi web, untuk Mus
 
 > Semua hasil adalah estimasi. Untuk kepastian hukum syar'i, tanyakan ke ustadz atau lembaga berwenang.
 
+## Akses tanpa internet
+
+Buka situs dengan internet sampai berkas aplikasi selesai diunduh. Semua kalkulator dapat dibuka kembali dari browser yang sama. Jika data situs dibersihkan, buka lagi secara online. Untuk memakai pembaruan, tutup semua tab IslamCal lalu buka kembali.
+
 ## Yang bisa dilakukan
 
 - Zakat: kalkulator zakat mal, penghasilan/profesi, emas, perak, perdagangan, pertanian, dan zakat fitrah, dengan riwayat hitungan.
